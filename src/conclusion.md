@@ -146772,3 +146772,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-01)
+
+### SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection
+**作者**: Chenchen Jing, Hongli Guo, Huarong Jia, Tianwei Bai, Che Sun, Yang Liu, Chunhua Shen
+**类别**: cs.AI
+**发布日期**: 2026-11-30
+**链接**: http://arxiv.org/abs/2611.41910v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation
+**作者**: Xu He, Runqi Wang, Hejia Chen, Jiaming Zhang, Haoxian Zhang, Songlin Tang, Changyuan Zheng, Yifan Xu, Minghong Cai, Liyang Chen, Yiran Qiao, Pengfei Wan, Zhiyong Wu
+**类别**: cs.CV
+**发布日期**: 2026-11-30
+**链接**: http://arxiv.org/abs/2611.41909v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement
+**作者**: Xueyi Liu, Haozhe Cui, Xizhe Feng, He Wang, Li Yi
+**类别**: cs.RO, cs.AI, cs.CV
+**发布日期**: 2026-11-30
+**链接**: http://arxiv.org/abs/2611.41908v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors
+**作者**: Junyuan Xiao, Guangmo Yi, Jingqi Tian, Cheng Chen, Lionel Z. Wang, Wenming Yang, Xinjie Li
+**类别**: cs.CV
+**发布日期**: 2026-11-30
+**链接**: http://arxiv.org/abs/2611.41907v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### When and Why Muon Wins: A Complexity-Theoretic Separation from SGD
+**作者**: Hongyi Tao, Dingzhi Yu, Difan Zou, Lijun Zhang
+**类别**: cs.LG, cs.AI, cs.CL, math.OC, stat.ML
+**发布日期**: 2026-11-30
+**链接**: http://arxiv.org/abs/2611.41906v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction
+**作者**: Frano Rajič, Yutong Chen, Haofei Xu, Zador Pataki, Marc Pollefeys, Siyu Tang
+**类别**: cs.CV
+**发布日期**: 2026-11-30
+**链接**: http://arxiv.org/abs/2611.41905v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image
+**作者**: I-Ting Tsai, Abe Davis, Bharath Hariharan
+**类别**: cs.CV
+**发布日期**: 2026-11-30
+**链接**: http://arxiv.org/abs/2611.41904v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control
+**作者**: Shu Han, Bohan Li, Shuaiwei Wang, Gen Li, Hangyu Li, Yu Dong, Ji Wu, Hao Zhao, Xiaopeng Li
+**类别**: cs.CV, cs.RO
+**发布日期**: 2026-11-30
+**链接**: http://arxiv.org/abs/2611.41903v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training
+**作者**: Zisu Huang, Zicong Zhang, Jingwen Xu, Rui Wang, Yifan Yang, Muzhao Tian, Xuemei Gao, Qi Dai, Bei Liu, Kai Qiu, Dongdong Chen, Xiaoqing Zheng, Chong Luo
+**类别**: cs.AI
+**发布日期**: 2026-11-30
+**链接**: http://arxiv.org/abs/2611.41901v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Hodge Spectral Concentration in Simplicial Complex Neural Networks
+**作者**: Iris Liao, Maximilian Krahn, Emre Ulusoy, Lennart Bastian, Tolga Birdal
+**类别**: cs.LG
+**发布日期**: 2026-11-30
+**链接**: http://arxiv.org/abs/2611.41894v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows
+**作者**: Guy Levy, Dana Cohen-Bar, Dor Verbin, Or Patashnik, Daniel Cohen-Or
+**类别**: cs.CV, cs.GR, cs.LG
+**发布日期**: 2026-11-30
+**链接**: http://arxiv.org/abs/2611.41893v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### The Emergence of Action Spaces in Reinforcement Learning
+**作者**: Dengzhe Hou, Fangzhou Lin, Xueying Zhan, Kazunori D Yamada
+**类别**: cs.LG, cs.AI
+**发布日期**: 2026-11-30
+**链接**: http://arxiv.org/abs/2611.41888v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms
+**作者**: Dravyansh Sharma
+**类别**: cs.LG
+**发布日期**: 2026-11-30
+**链接**: http://arxiv.org/abs/2611.41887v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Control Barrier Function Synthesis for Differential-Algebraic Systems
+**作者**: Hongchao Zhang, Mohamad H. Kazma, Ben Wooding, Meiyi Ma, Taylor T. Johnson, Ahmad F. Taha
+**类别**: eess.SY, cs.RO
+**发布日期**: 2026-11-30
+**链接**: http://arxiv.org/abs/2611.41885v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers
+**作者**: Nasma Chaoui, Richard Khoury
+**类别**: cs.CL
+**发布日期**: 2026-11-30
+**链接**: http://arxiv.org/abs/2611.41884v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
