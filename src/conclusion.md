@@ -146926,3 +146926,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-02)
+
+### MARS: Segment Anything via Correspondence Matching
+**作者**: Yufei Deng, Youmin Zhang, Junchao Yuan, Chenyang Fu, Yuchen Wan, Rong Xiao, Fabio Tosi, Matteo Poggi
+**类别**: cs.CV
+**发布日期**: 2026-12-01
+**链接**: http://arxiv.org/abs/2612.02457v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents
+**作者**: John Lau, Ziheng Tan, Chenyu Lu, Sing Wing Shu, Ben Fei, Qiushi Sun, Hao Zhu, Qifeng Chen
+**类别**: cs.AI
+**发布日期**: 2026-12-01
+**链接**: http://arxiv.org/abs/2612.02456v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion
+**作者**: Runyi Yang, Mengjiao Ma, Letian Shi, Deheng Zhang, Kanzhi Wu, Lei Sun, Luc Van Gool, Ajad Chhatkuli, Danda Pani Paudel
+**类别**: cs.CV
+**发布日期**: 2026-12-01
+**链接**: http://arxiv.org/abs/2612.02454v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models
+**作者**: Junyuan Xiao, Yawen Shao, Siyu Ren, Xin Zhou, Jingqi Tian, Cheng Chen, Kepan Nan, Chen Zhao, Zhennan Chen, Zhehan Kan, Yanlin Liu, FengJiao Chen, Xuezhi Cao, Wenming Yang, Dingkang Liang
+**类别**: cs.CV
+**发布日期**: 2026-12-01
+**链接**: http://arxiv.org/abs/2612.02452v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers
+**作者**: Shangye Song, Yun Sing Koh, Xinyu Zhang
+**类别**: cs.CV
+**发布日期**: 2026-12-01
+**链接**: http://arxiv.org/abs/2612.02451v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions
+**作者**: Maksat Kengeskanov, Nina Konovalova, Ramazan Fazylov, Fabio Pizzati, Ivan Laptev
+**类别**: cs.CV
+**发布日期**: 2026-12-01
+**链接**: http://arxiv.org/abs/2612.02450v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning
+**作者**: Ruixiang Zhang
+**类别**: cs.LG
+**发布日期**: 2026-12-01
+**链接**: http://arxiv.org/abs/2612.02448v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### WASD: Writing Agents Steer Dreams
+**作者**: Xi Lin, Zhixu Li, Wenqian Zhang, Zhenghao Ni, Dayong Fang, Jiachen Li
+**类别**: cs.RO, cs.AI, cs.LG
+**发布日期**: 2026-12-01
+**链接**: http://arxiv.org/abs/2612.02446v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents
+**作者**: Minkyeong Jeon, Seokju Cho, Eunju Yang, Donghwan Shin, Honggyu An, Seojeong Park, Wooseok Jang, Jaewoo Jung, Mungyeom Kim, Min-Hung Chen, Hyunjung Shim, Seungryong Kim
+**类别**: cs.CV, cs.AI
+**发布日期**: 2026-12-01
+**链接**: http://arxiv.org/abs/2612.02447v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### CoRest: Multi-View Image Restoration with Geometric Guidance
+**作者**: Yu-Ju Tsai, Lee Hsin-Ying, Ming-Hsuan Yang
+**类别**: cs.CV
+**发布日期**: 2026-12-01
+**链接**: http://arxiv.org/abs/2612.02445v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### What if ...? Interventional Resimulation of Physical Interactions from Video
+**作者**: Rui Zhang, Yuming Li, Yingbang Zang, Runwu Shi, Jiahang Cao, Mu Nan, Weijian Mai, Dafei Qin, Taku Komura, Andrew F. Luo
+**类别**: cs.CV
+**发布日期**: 2026-12-01
+**链接**: http://arxiv.org/abs/2612.02444v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### 4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild
+**作者**: Nathalie Claire Chang, Yehonathan Litman, Xiaoxuan Ma, Nicolás Ugrinovic, Fernando De la Torre, Kris Kitani, Shubham Tulsiani
+**类别**: cs.CV
+**发布日期**: 2026-12-01
+**链接**: http://arxiv.org/abs/2612.02443v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Freehand: The Bitter Lesson Comes to Agent Harnesses
+**作者**: Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo
+**类别**: cs.AI, cs.CL, cs.SE
+**发布日期**: 2026-12-01
+**链接**: http://arxiv.org/abs/2612.02442v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning
+**作者**: Hanzhe Hu, Shubham Tulsiani
+**类别**: cs.CV
+**发布日期**: 2026-12-01
+**链接**: http://arxiv.org/abs/2612.02440v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors
+**作者**: Guian Fang, Mengsha Liu, Mike Zheng Shou
+**类别**: cs.CV
+**发布日期**: 2026-12-01
+**链接**: http://arxiv.org/abs/2612.02439v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
