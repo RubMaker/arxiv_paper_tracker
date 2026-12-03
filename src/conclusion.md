@@ -147080,3 +147080,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-03)
+
+### Lightning Context Parallel
+**作者**: Aryan V S, Guande He, Tianpei Gu, Nan Liu, Chris Rockwell, Yanke Song, Xun Huang
+**类别**: cs.DC
+**发布日期**: 2026-12-02
+**链接**: http://arxiv.org/abs/2612.04363v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments
+**作者**: Chengyang Li, Bai Xu, Chi Su, Anqi Li, Haowen Sun, Kui Wu, Li Lin, Yiming Shi, Jinshan Ren, Fengrui Tian, Chenhao Li, Maximilian Schmitz, Zhiyang Dou, Zhen Wu, Zihan Wang, Shuangyu Xie, Kaiyuan Chen, Yuxin Chen, Thomas Tian, Boris Ivanovic, Yi Ru Wang, Kolento Hou, Yuxuan Kuang, Xiangtong Yao, Yi Xie, Jiahui Lei, Wentao Zhu, Yizhou Wang, Yueqi Duan, Mingsheng Long, Mingyu Ding, Alois Knoll, Jan Peters, Danica Kragic, Aude Billard, Robert Katzschmann, Dhruv Shah, Wojciech Matusik, Marco Pavone, Abhishek Gupta, Dieter Fox, Masayoshi Tomizuka, Ken Goldberg, Jitendra Malik, Zhaoshuo Li, C. Karen Liu, Jiajun Wu, Jianfei Yang, Shuran Song, Linxi "Jim" Fan, Ming-Yu Liu, Pieter Abbeel, Jialong Wu, Fangfu Liu, Jiangran Lyu
+**类别**: cs.RO
+**发布日期**: 2026-12-02
+**链接**: http://arxiv.org/abs/2612.04362v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying
+**作者**: Qixin Xiao, Zhengjie Xu, Ye Li, Haochen Liu, Stella X. Yu
+**类别**: cs.RO, cs.CV, cs.LG
+**发布日期**: 2026-12-02
+**链接**: http://arxiv.org/abs/2612.04361v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### WAMderer: Spatially Grounded World-Action Model for Coherent Traversals
+**作者**: Siyoon Jin, Dahyun Chung, Deokhwa Kim, Kwonyoung Kim, Seungryong Kim, Somi Jeong
+**类别**: cs.CV
+**发布日期**: 2026-12-02
+**链接**: http://arxiv.org/abs/2612.04359v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### SomaWAM: Learning How the Body Meets the World
+**作者**: Yinxi Wang, Yiming Zhang, Jiaming Liu, Hao Chen, Zeping Xi, Zean Xi, Yankai Shu, Peiyuan Zhi, Zihan Yang, Chenyang Gu, Sixiang Chen, Huajie Tan, Shanghang Zhang
+**类别**: cs.RO
+**发布日期**: 2026-12-02
+**链接**: http://arxiv.org/abs/2612.04358v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### AnyH: One Action-Chunking Policy for Any Execution Horizon
+**作者**: Guian Fang, Hai Ci, Mike Zheng Shou
+**类别**: cs.RO
+**发布日期**: 2026-12-02
+**链接**: http://arxiv.org/abs/2612.04360v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Grounded Policy Learning for Computer Use Agents
+**作者**: Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin
+**类别**: cs.AI, cs.CL, cs.CV
+**发布日期**: 2026-12-02
+**链接**: http://arxiv.org/abs/2612.04357v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### LoP3R: Long Sequence Panoramic 3D Reconstruction
+**作者**: Mungyeom Kim, Jahyeok Koo, Jongmin Lee, Honggyu An, Minkyeong Jeon, Jaeyeong Kim, Wonjun Seong, Hyeongbok Kim, Seungryong Kim
+**类别**: cs.CV
+**发布日期**: 2026-12-02
+**链接**: http://arxiv.org/abs/2612.04356v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Rover: Interaction-Preserving Video Reshooting
+**作者**: Chaoyue Song, Tianshi Cao, Kangxue Yin, Shengyu Huang, Tianchang Shen, Zan Gojcic, Fayao Liu, Guosheng Lin, Jiawei Ren
+**类别**: cs.CV
+**发布日期**: 2026-12-02
+**链接**: http://arxiv.org/abs/2612.04354v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks
+**作者**: Hongbo Chen, Zihao Ren
+**类别**: cs.LG, cs.AI, math.OC
+**发布日期**: 2026-12-02
+**链接**: http://arxiv.org/abs/2612.04353v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Praxis-1: From Video Pretraining to Robot Control
+**作者**: Aarush Gupta, Anastasis Germanidis, Andy Chen, Anton Pankratov, Áron Filkey, Baptiste Bellot-Gurlet, Cindy Wang, Cole Garry, Daniel Mendelevitch, Ethan Rosenthal, Georgy Savva, Hui Zhang, Jill Couser, Jimei Yang, Kyra Mozley, Lucas Kabela, Omar El Khalifi, Oscar Fossey, Pablo Pernías, Pedro Gengo, Piero Esposito, Rik Heijdens, Tarek Ayed, Thomas Rossi, Wei Zhang, Yassine Tahi, Ziyi Tang
+**类别**: cs.RO
+**发布日期**: 2026-12-02
+**链接**: http://arxiv.org/abs/2612.04352v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy
+**作者**: Keiya Hirashima, Naoto Harada, Takayuki R. Saitoh, Kentaro Nomura, Masaki Iwasawa, Dennis Bollweg, Kohji Yoshikawa, Yohei Miki, Tetsuro Asano, Yutaka Hirai, Takashi Okamoto, Kana Moriwaki, Junichiro Makino, Matthew T. Bettencour, Laura Morgenstern, Mathis Bode, Michiko S. Fujii
+**类别**: astro-ph.GA, cs.CE, cs.DC
+**发布日期**: 2026-12-02
+**链接**: http://arxiv.org/abs/2612.04351v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait
+**作者**: Liming Kuang, Yordanka Velikova, Luca Collorone, Arthur Moreau, Eduardo Pérez-Pellitero, Benjamin Busam
+**类别**: cs.CV, cs.RO
+**发布日期**: 2026-12-02
+**链接**: http://arxiv.org/abs/2612.04350v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding
+**作者**: Woojeong Jin, Ho-Deok Jang, Inwoong Lee, Taeoh Kim, Dongyoon Wee, Minho Shim, Seungryong Kim
+**类别**: cs.CV
+**发布日期**: 2026-12-02
+**链接**: http://arxiv.org/abs/2612.04349v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts
+**作者**: Adolfo Gonzalez, Victor Parada
+**类别**: cs.LG, cs.AI, cs.CE
+**发布日期**: 2026-12-02
+**链接**: http://arxiv.org/abs/2612.04348v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
