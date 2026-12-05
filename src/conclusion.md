@@ -147234,3 +147234,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-05)
+
+### Agentic Geometric Perception
+**作者**: Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su, Bowen Wen, Ryo Hachiuma, Byung-Kwan Lee, Siyi Chen, Valts Blukis, Chiao-An Yang, Sifei Liu, Stan Birchfield, Jan Kautz, Seungryong Kim, Yu-Chiang Frank Wang, Min-Hung Chen
+**类别**: cs.CV, cs.AI
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06322v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Linear? Representation? Hypothesis?
+**作者**: Benjamin Heinzerling, Kentaro Inui
+**类别**: cs.CL
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06321v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture
+**作者**: Wataru Ikeda, Ryosuke Hori, Mariko Isogawa, Vladislav Golyanik
+**类别**: cs.CV
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06320v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Learning to Learn Experiential Knowledge
+**作者**: Tong Chen, Teng Xiao, Mohan Cao, Chuanyang Jin, Faeze Brahman, Akari Asai, Hannaneh Hajishirzi, Luke Zettlemoyer
+**类别**: cs.CL, cs.LG
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06319v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration
+**作者**: Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin, Yu-Chee Tseng, Yu-Lun Liu
+**类别**: cs.CV, cs.AI
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06318v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers
+**作者**: Haodi Weng, Bohan Li, Tong Zhao, Dongcheng Luo, Zhenxin Diao, Xiwu Chen, Feiyang Tan, Hangning Zhou, Hao Zhao
+**类别**: cs.CV, cs.RO
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06316v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation
+**作者**: Ziqi Ye, Zepeng Xin, Zhen Zou, Danfeng Li, Ziyang Gong, Hongruixuan Chen, Di Wang, Xiaoxing Hu, Dongshuo Yin, Zhihang Zhong, Yue Zhou, Xiangyong Cao, Xue Yang, Yansheng Li, Haifeng Li, Feng Xu, Haipeng Wang, Junchi Yan
+**类别**: cs.CV
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06315v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?
+**作者**: Yusuf Dalva, Arpit Bansal, Ashwini Pokle, Peyman Milanfar, Mauricio Delbracio
+**类别**: cs.CV
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06314v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours
+**作者**: Jerry Xiong, Ying Shen, Ismini Lourentzou
+**类别**: cs.CV, cs.AI
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06312v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Sphere Encoders for One-Step Text-to-Image Generation
+**作者**: Ruchit Rawal, Menglin Jia, Kaiyu Yue, Tom Goldstein
+**类别**: cs.CV, cs.LG
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06311v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing
+**作者**: Hao Phung, Matan Levy, Kfir Aberman, Hadar Averbuch-Elor
+**类别**: cs.CV
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06310v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Introspective Features for Failure Prediction in Vision-Language-Action Models
+**作者**: Ziyao Shangguan, Ann Song, Tesca Fitzgerald
+**类别**: cs.RO, cs.AI, cs.LG
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06308v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Low-entanglement tensor-network reservoir computing with memory provided by width
+**作者**: Ryo Sakai, Kohei Suzuki
+**类别**: quant-ph, cs.LG
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06309v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### DexNDF: Object-Aware Geometric Dexterous Hand Priors
+**作者**: Zuhao Liu, Tolga Birdal
+**类别**: cs.RO, cs.CV, stat.ML
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06306v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information
+**作者**: Ryo Sakai, Yu Yamashiro
+**类别**: quant-ph, cs.LG
+**发布日期**: 2026-12-03
+**链接**: http://arxiv.org/abs/2612.06305v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
