@@ -147388,3 +147388,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-08)
+
+### Evaluation of a Cross-Domain SSL-Pretrained Point-Cloud Encoder on Aerial LiDAR
+**作者**: Nischal Singh
+**类别**: cs.CV
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.10974v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning
+**作者**: Yuliang Cai, Qiyang Zhou, Yuanjian Wu, Peng Wang, Liang Ding, Li Shen
+**类别**: cs.LG
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.10972v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories
+**作者**: Wenbin Che, Hongce Zhang
+**类别**: cs.AI, cs.AR
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.10971v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Relaxing the Equal-Weight Assumption: A Citation Intent-Framework for Novelty Measurement of Academic Papers
+**作者**: Yi Xiang, Chenggang Yang, Chengzhi Zhang
+**类别**: cs.DL, cs.CL, cs.IR
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.10968v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation
+**作者**: Zonghao Ying, Huize Luo, Wenxin Zhang, Tianyuan Zhang, Yisong Xiao, Jiangfan Liu, Aishan Liu, Xianglong Liu
+**类别**: cs.CR
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.10967v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs
+**作者**: Weiyang Huang, Xuefeng Bai, Kehai Chen, Yibin Chen, Min Zhang
+**类别**: cs.CL
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.10965v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Structured Intervention Modeling and Reinforcement Alignment for Cognitive Behavioral Therapy Counseling
+**作者**: Wenjie Zheng, Qiming Xie, Jianfei Yu, Rui Xia
+**类别**: cs.AI
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.10964v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Double-Ended Queues Based on Software Combining
+**作者**: Panagiota Fatourou, Petros Papadogiannakis, Nikos Arvanitakis, Ajay Singh
+**类别**: cs.DC
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.10963v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### GUAVA: GUiding Adaptation to Virtually Any Modality
+**作者**: Michelle Li, Milan Ganai, Marco Pavone
+**类别**: cs.LG, cs.AI, cs.CV, cs.RO
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.10961v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### RIVEL: From Intervention Responses to Visual Evidence for Frozen Vision-Language Models
+**作者**: Chao Huang, Maodong Wu, Jinyi Xu, Peng Chen, Chengliang Liu, Wenqi Ren, Xiaochun Cao
+**类别**: cs.CV
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.10960v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### 3DE-Agent: Toward Universal Instruction-Driven Agentic 3D Editing
+**作者**: Liyi Chen, Guowen Zhang, Pengfei Wang, Zhiyuan Ma, Yuhui Wu, Lei Zhang
+**类别**: cs.CV
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.10959v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### CrossReplay: Prefix Caching Across Hybrid Language Models
+**作者**: Zimo Zhang, Yirui Liu, Zhan Qin, Jiawei Shao, Kui Ren, Xuelong Li
+**类别**: cs.AI
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.10955v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting
+**作者**: Yuru Xiao, Qiaowei Miao, Kui Jiang, Xianming Liu, Sheng Yang
+**类别**: cs.CV, cs.AI
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.10951v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Quantitative Convergence and Uniform Error Bounds for Third-Order Langevin Samplers
+**作者**: Yahui Wang, Yingli Wang, Yinhao Wu
+**类别**: math.NA, cs.LG, stat.CO
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.10950v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base
+**作者**: Binbin Zuo, Hao Zhao, Liang Wu, Shan Gu, Kaiwen Jiang, Yuanheng Zhu, Jian Zhao, Dongbin Zhao, Jian Xu, Bo Zheng
+**类别**: cs.AI, cs.SE
+**发布日期**: 2026-12-07
+**链接**: http://arxiv.org/abs/2612.10949v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
