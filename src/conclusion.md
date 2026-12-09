@@ -147542,3 +147542,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-09)
+
+### MOCA: Multi-Object Clustering and Assembly with Rectified Point Flow
+**作者**: Nicolas Dickenmann, Tao Sun, Martin JJ. Bucher, Jing Zhang, Iro Armeni
+**类别**: cs.CV
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13582v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Label noise improves implicit regularization in linear networks for matrix sensing
+**作者**: Arthur Stéphanovitch, Austin Stromme
+**类别**: cs.LG, stat.ML
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13581v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling
+**作者**: Lin Yao
+**类别**: cs.RO
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13580v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency
+**作者**: Gianluca De Stefano, Aleksei Stafeev, Prerak Mittal, Tim Recktenwald, Davide Bombelli, Andrea Lanzi, Giancarlo Pellegrino
+**类别**: cs.CR
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13578v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings
+**作者**: David Tarjan
+**类别**: cs.CL, cs.LG
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13575v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization
+**作者**: Ravi Kiran Chikkala, Jemsungba Walling, Lennart Keller, Goran Glavaš
+**类别**: cs.CL
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13565v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation
+**作者**: Dionysis Christopoulos, Bill Psomas, Sotirios Spanos, Valerio Marsocci, Valsamis Ntouskos, Giorgos Tolias, Konstantinos Karantzalos
+**类别**: cs.CV
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13564v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### PBKDF2 Inherits HMAC Key Collisions
+**作者**: Milan Broz
+**类别**: cs.CR
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13554v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Training Language Models to Orchestrate Their Own Exploration
+**作者**: Ian Wu, Yuxiao Qu, Amrith Setlur, Shilun Li, Xuandi Ren, Satyaki Chakraborty, Venkatesan Guruswami, Aviral Kumar
+**类别**: cs.LG, cs.AI, cs.CL
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13552v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics
+**作者**: Enric Cervera
+**类别**: cs.RO, cs.SE
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13548v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction
+**作者**: Zhiping Jin, Biao Liu, Qi Xu, Xingquan Li, Bo Yuan
+**类别**: cs.AI, cs.AR
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13547v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Recovery, Transfer and Forgetting with On-Policy Distillation
+**作者**: Ashutosh Adhikari, Florian Strub, Tom Hosking
+**类别**: cs.LG, cs.AI
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13544v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models
+**作者**: Ziqi Wang, Boyan Han, Yiwei Wang, Junsong Yuan, Yujun Cai
+**类别**: cs.SD, cs.AI, cs.CL
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13543v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving
+**作者**: Mona Moghadampanah, Adib Rezaei Shahmirzadi, Farhana Amin, Dimitrios S. Nikolopoulos
+**类别**: cs.DC
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13541v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes
+**作者**: Nathan Shankar, Hujun Yin, Pawel Ladosz
+**类别**: cs.RO, cs.CV
+**发布日期**: 2026-12-08
+**链接**: http://arxiv.org/abs/2612.13533v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
