@@ -147696,3 +147696,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-10)
+
+### Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers
+**作者**: Yunjae Won, Hyeonbin Hwang, Minjoon Seo, Seong Joon Oh
+**类别**: cs.LG, cs.AI, cs.CL
+**发布日期**: 2026-12-09
+**链接**: http://arxiv.org/abs/2612.15491v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### StreamJIT: Duplex inference for Timely Proactive Video Interaction
+**作者**: Xuyi Yang, Xiaohan Wang, Wenhao Zhang, Chenlong Wang, Ziyu Xu, Hohin Kwan, Zheng Ji, Songlin Yang, Anyi Rao
+**类别**: cs.CV
+**发布日期**: 2026-12-09
+**链接**: http://arxiv.org/abs/2612.15490v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Learning to Write Contextualized Visual Memories for Personal AI Agents
+**作者**: Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman, Alexei A. Efros, Yong Jae Lee, Yuheng Li
+**类别**: cs.CV
+**发布日期**: 2026-12-09
+**链接**: http://arxiv.org/abs/2612.15489v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### On the science of autonomous research and discovery I
+**作者**: Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada, Ethan Lake, Noam Levi, Boris Shigida, Sanae Lotfi, Andrey Gromov
+**类别**: cs.AI, cond-mat.dis-nn, cs.LG, cs.MA
+**发布日期**: 2026-12-09
+**链接**: http://arxiv.org/abs/2612.15488v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim
+**作者**: Congrong Xu, Siyuan Bian, Jun Gao
+**类别**: cs.CV, cs.AI, cs.GR
+**发布日期**: 2026-12-09
+**链接**: http://arxiv.org/abs/2612.15487v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction
+**作者**: Jisang Han, Pedro Vélez, Mehdi S. M. Sajjadi, Seungryong Kim, Thiemo Alldieck
+**类别**: cs.CV
+**发布日期**: 2026-12-09
+**链接**: http://arxiv.org/abs/2612.15486v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion
+**作者**: Yeji Choi, Paul Hyunbin Cho, Claire Kim, Jaewon Min, Jin Hyeon Kim, Jihye Park, Hyunhee Park, Park Min Kyu, Hyungju Chun, Jeany Son, Seungryong Kim
+**类别**: cs.CV
+**发布日期**: 2026-12-09
+**链接**: http://arxiv.org/abs/2612.15485v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Quasipolynomial-size Private Simultaneous Messages, Improved PIR and LDC
+**作者**: Marshall Ball, Vladimir Podolskii, Morgan Prior
+**类别**: cs.CR, cs.CC, cs.IT
+**发布日期**: 2026-12-09
+**链接**: http://arxiv.org/abs/2612.15483v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Learning to Reason over Long-Horizon Personal Visual Data
+**作者**: Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman, Alexei A. Efros, Yong Jae Lee, Yuheng Li
+**类别**: cs.CV
+**发布日期**: 2026-12-09
+**链接**: http://arxiv.org/abs/2612.15482v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring
+**作者**: Pang-Chi Lo, Kashu Yamazaki, Yash Jangir, Brian Yang, Yidi Zhang, Katerina Fragkiadaki
+**类别**: cs.RO
+**发布日期**: 2026-12-09
+**链接**: http://arxiv.org/abs/2612.15479v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies
+**作者**: Nidhal Jegham, Chan Young Koh, Boris Gamazaychikov, Sasha Luccioni
+**类别**: cs.AI
+**发布日期**: 2026-12-09
+**链接**: http://arxiv.org/abs/2612.15475v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use
+**作者**: Xvyuan Liu, Honglin Zhang, Zhiheng Zheng, Zhaolu Wang, Zhuohang Li, Jingbo Xu, Yuwei Du, Jianjie Fang, Xin Zhang, Rongze Tang, Wentao Jiang, Zinuo Zhang, Changxi Wen, Xinchang Zhang, Zekai Chen, Lihong Wang, Liangwei Qin, Yiping Ma, Shuohang Zhang, Haisheng Su, Fengli Xu, Chen Gao, Wei Wu, Yong Li
+**类别**: cs.RO, cs.LG
+**发布日期**: 2026-12-09
+**链接**: http://arxiv.org/abs/2612.15470v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design
+**作者**: Yongjun He, Boran Han, Annan Yu, Yu Huang, Xiyuan Zhang, Bernie Wang, Shuai Zhang
+**类别**: cs.LG, cs.DC
+**发布日期**: 2026-12-09
+**链接**: http://arxiv.org/abs/2612.15467v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Proof or Hack? Hacks are Contagious, Intelligence is Less So
+**作者**: Hongzhou Lin, Mikhail Belkin
+**类别**: cs.AI, cs.LG
+**发布日期**: 2026-12-09
+**链接**: http://arxiv.org/abs/2612.15466v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology
+**作者**: Haipeng Zhao, Shahira Abousamra, Meilong Xu, Aniruddha Ganguly, Michael L. Miller, Chao Chen
+**类别**: cs.CV
+**发布日期**: 2026-12-09
+**链接**: http://arxiv.org/abs/2612.15465v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
