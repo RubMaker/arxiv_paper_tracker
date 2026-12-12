@@ -148004,3 +148004,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-12)
+
+### MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
+**作者**: Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou, Vishal M. Patel, Lunbo Xu, Xiaohui Tao, Zhe Gan
+**类别**: cs.CV, cs.AI, cs.IR
+**发布日期**: 2026-12-10
+**链接**: http://arxiv.org/abs/2612.17347v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Code as Pixels: Language Model Programs for Better Image Diffusion
+**作者**: Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, Shitian Zhao, Vitor Guizilini, Chen Wei, Junjie Ye, Yue Wang
+**类别**: cs.CV
+**发布日期**: 2026-12-10
+**链接**: http://arxiv.org/abs/2612.17346v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing
+**作者**: Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang, He Syu, Yi-Ruei Liu, Wei-Lun Chao, Yu-Lun Liu
+**类别**: cs.CV
+**发布日期**: 2026-12-10
+**链接**: http://arxiv.org/abs/2612.17345v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### SoPhy: Physically Plausible Video Generation via Self-Distillation
+**作者**: Md Haider Zama, David Romero, Salman Khan, Ivan Laptev, Fabio Pizzati
+**类别**: cs.CV, cs.LG
+**发布日期**: 2026-12-10
+**链接**: http://arxiv.org/abs/2612.17344v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### MAGE: Metric Agentic Geometry Estimation using Accidental Rulers
+**作者**: Guangzhao He, Linyi Jin, Pratul P. Srinivasan, Hadar Averbuch-Elor, Wei-Chiu Ma, George Kopanas, Noah Snavely, Aleksander Holynski, Jonathan T. Barron, Philipp Henzler, Dor Verbin
+**类别**: cs.CV
+**发布日期**: 2026-12-10
+**链接**: http://arxiv.org/abs/2612.17342v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### SoundingBoxes: What, When, and Where Sounds Occur in Videos
+**作者**: Mengyu Yang, Oriol Nieto, Johannes Imort, Anqi Yang, Zhiwen Cao, Naji Khosravan, James Hays, Justin Salamon, Bryan Russell, Prem Seetharaman
+**类别**: cs.CV, cs.SD
+**发布日期**: 2026-12-10
+**链接**: http://arxiv.org/abs/2612.17343v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Learning Electron Densities for Quantum-Informed Modeling of Biological Systems
+**作者**: Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas, Franco Pellegrini, Debojyoti Das, Ishan Nadkarni, Mario Geiger, Mohammad Ghazi-Vakili, Roman Zubatyuk, Darcie Miller, M. Madan Babu, Emine Kucukbenli, Christoph Gorgulla
+**类别**: physics.chem-ph, cs.LG, q-bio.BM
+**发布日期**: 2026-12-10
+**链接**: http://arxiv.org/abs/2612.17340v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Agentic Video Motion Editing with Point Tracks
+**作者**: Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng, Yao-Chih Lee, Jia-Bin Huang, Yu-Lun Liu
+**类别**: cs.CV, cs.AI
+**发布日期**: 2026-12-10
+**链接**: http://arxiv.org/abs/2612.17336v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations
+**作者**: Elvis Hsieh, Wen-Han Hsieh, Zu Wang, Jiahe Pan, André Gonçalves Gomes, Xiaowen Qiu, Preston Culbertson, Zhenjia Xu
+**类别**: cs.RO
+**发布日期**: 2026-12-10
+**链接**: http://arxiv.org/abs/2612.17334v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval
+**作者**: Honggyu An, Mungyeom Kim, Minkyeong Jeon, Jisang Han, Jaewoo Jung, Sunghwan Hong, Takuya Narihira, Kazumi Fukuda, Donghwan Shin, Yuki Mitsufuji, Seungryong Kim
+**类别**: cs.CV
+**发布日期**: 2026-12-10
+**链接**: http://arxiv.org/abs/2612.17335v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?
+**作者**: Jiacheng Zhu, Yuxiang Wei, Fred Zhang, Kilian Lieret, John Yang, Yichuan Wang, Zhifei Li, Andy Su, Dinghuai Zhang, Pengcheng Yin, Yi Zhang, Yining Yang, Chao Zhou, Chen Liang, JX Lin, Joseph E. Gonzalez, Matei Zaharia, Tri Dao, Naila Murray, Luke Zettlemoyer, Tianhe Yu, Zhiqing Sun, Madian Khabsa, Siqi Zuo, Rui Hou
+**类别**: cs.AI
+**发布日期**: 2026-12-10
+**链接**: http://arxiv.org/abs/2612.17333v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering
+**作者**: Clinton Enwerem, John S. Baras, Calin Belta
+**类别**: cs.RO, eess.SY, math.OC
+**发布日期**: 2026-12-10
+**链接**: http://arxiv.org/abs/2612.17331v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans
+**作者**: Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo, Pattie Maes
+**类别**: cs.HC, cs.AI
+**发布日期**: 2026-12-10
+**链接**: http://arxiv.org/abs/2612.17326v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### PhysHow: Grounding Procedural Knowledge into Physical Experience
+**作者**: Jieneng Chen, Ruihong Shen, Chengxin Qian, Evans Han, Haowen Zhou, Sean Wu, Joshua B. Tenenbaum, Zhanpeng He, James Zou, Jiajun Wu
+**类别**: cs.RO, cs.AI
+**发布日期**: 2026-12-10
+**链接**: http://arxiv.org/abs/2612.17324v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding
+**作者**: Deheng Zhang, Letian Shi, Sayan Deb Sarkar, Runyi Yang, Yuqian Fu, Lei Sun, Kanzhi Wu, Luc Van Gool, Ajad Chhatkuli, Danda Pani Paudel
+**类别**: cs.CV
+**发布日期**: 2026-12-10
+**链接**: http://arxiv.org/abs/2612.17323v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
