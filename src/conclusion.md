@@ -148158,3 +148158,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-15)
+
+### SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning
+**作者**: Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu, Qiayuan Liao, Koushil Sreenath
+**类别**: cs.RO, cs.LG, eess.SY
+**发布日期**: 2026-12-14
+**链接**: http://arxiv.org/abs/2612.22962v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis
+**作者**: Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam
+**类别**: cs.LG, eess.SY, math.OC
+**发布日期**: 2026-12-14
+**链接**: http://arxiv.org/abs/2612.22960v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots
+**作者**: Wenrui Bao, Anh Dao, Chetan Choudhary, Huanrui Yang, Di Wu, Yuzhang Shang
+**类别**: cs.RO, cs.AI, cs.CL
+**发布日期**: 2026-12-14
+**链接**: http://arxiv.org/abs/2612.22959v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs
+**作者**: Wenxuan Hu, Zhiguo Zeng
+**类别**: cs.RO
+**发布日期**: 2026-12-14
+**链接**: http://arxiv.org/abs/2612.22954v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Provenance Tracing for World Models: Was This Agent Trained in My World Model?
+**作者**: Bihe Zhao, Xun Wang, Franziska Boenisch, Adam Dziedzic
+**类别**: cs.LG
+**发布日期**: 2026-12-14
+**链接**: http://arxiv.org/abs/2612.22953v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Silent Completion: What Language Models Do with Unstated Physical Premises
+**作者**: Arkan Kautsar, Shibo Jin
+**类别**: cs.CL, cs.AI
+**发布日期**: 2026-12-14
+**链接**: http://arxiv.org/abs/2612.22952v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Just-in-Time Worlds: An Agentic World Model That Grows Where You Go
+**作者**: Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan, Chunhua Shen
+**类别**: cs.CV, cs.AI
+**发布日期**: 2026-12-14
+**链接**: http://arxiv.org/abs/2612.22951v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy
+**作者**: Jini Yang, Chenglin Cui, Seungryong Kim, Changjae Oh
+**类别**: cs.CV
+**发布日期**: 2026-12-14
+**链接**: http://arxiv.org/abs/2612.22942v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment
+**作者**: Manyuan Zhang, Pingrui Zhang, Jinjia Lin, Guanglu Wan, Jie Hu
+**类别**: cs.RO
+**发布日期**: 2026-12-14
+**链接**: http://arxiv.org/abs/2612.22941v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### The Metacognitive Anatomy of Multi-Turn Failures in LLMs
+**作者**: Gabrielle Kaili-May Liu, Ben Bogin, Shawn Xu, Dror Marcus, Shruthi Prabhakara, Avinatan Hassidim, Yossi Matias, Arman Cohan, Alon Jacovi, Mohit Agarwal
+**类别**: cs.CL, cs.AI
+**发布日期**: 2026-12-14
+**链接**: http://arxiv.org/abs/2612.22939v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation
+**作者**: Yuanzhe Ni, Zhangzheng Tu, Yao Mu
+**类别**: cs.RO
+**发布日期**: 2026-12-14
+**链接**: http://arxiv.org/abs/2612.22936v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching
+**作者**: Nengneng Yu, Peiqing Chen, Yuchen You, Sixian Xiong, Yibo Zhao, Lin Yang, Zaoxing Liu
+**类别**: cs.AI, cs.MA, cs.OS, cs.PF, cs.SE
+**发布日期**: 2026-12-14
+**链接**: http://arxiv.org/abs/2612.22935v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo
+**作者**: Haoyan Yang, Sai Akhil Kogilathota, Xiang Li, Solha Park, Tianming Sha, Jiawei Zhou
+**类别**: cs.AI, cs.CL
+**发布日期**: 2026-12-14
+**链接**: http://arxiv.org/abs/2612.22933v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting
+**作者**: Yuemin Mao, Richard Xu, Uksang Yoo, Romina Mir, Kalie Ching, Jonathan Francis, Jeffrey Ichnowski
+**类别**: cs.RO
+**发布日期**: 2026-12-14
+**链接**: http://arxiv.org/abs/2612.22931v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### The minimax regret of convex bandits on an interval
+**作者**: Andrew Gao, William Gao
+**类别**: cs.LG
+**发布日期**: 2026-12-14
+**链接**: http://arxiv.org/abs/2612.22929v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
