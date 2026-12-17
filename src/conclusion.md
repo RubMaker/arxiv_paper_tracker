@@ -148466,3 +148466,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-17)
+
+### ReSight: Agentic Tracking for Referring Video Object Segmentation
+**作者**: Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh, Sajjad Ghiasvand, Seyedarmin Azizi
+**类别**: cs.CV, cs.AI
+**发布日期**: 2026-12-15
+**链接**: http://arxiv.org/abs/2612.25148v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### MapSplat: Feed-Forward Geometry Beyond Visible Surfaces
+**作者**: Mehar Khurana, Nikhil Keetha, Khiem Vuong, Marcel Schreiber, Tarasha Khurana, Deva Ramanan
+**类别**: cs.CV
+**发布日期**: 2026-12-15
+**链接**: http://arxiv.org/abs/2612.25145v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### PokeBot: Physics-Ready Digital Twins from a Phone and a Poke
+**作者**: Yuze Cai, Zehao Wen, Justin Ely, Tuhin Basu, Yash Jangir, Homanga Bharadhwaj
+**类别**: cs.RO, cs.AI
+**发布日期**: 2026-12-15
+**链接**: http://arxiv.org/abs/2612.25144v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards
+**作者**: Viet Nguyen, Chi Tran, Anh Nguyen, Vishal M. Patel
+**类别**: cs.CV, cs.CL
+**发布日期**: 2026-12-15
+**链接**: http://arxiv.org/abs/2612.25141v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Tour the World Using Internet Photos
+**作者**: Laith Tahboub, Vinayak Gupta, Hadi Alzayer, Jia-Bin Huang
+**类别**: cs.CV
+**发布日期**: 2026-12-15
+**链接**: http://arxiv.org/abs/2612.25140v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget
+**作者**: Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo, Gertjan J. Burghouts, Cees G. M. Snoek
+**类别**: cs.CV, cs.LG
+**发布日期**: 2026-12-15
+**链接**: http://arxiv.org/abs/2612.25139v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### SELFPro: Single Image to Editable Element-Level Facade Programs
+**作者**: Jiyeon Han, Hiroo Maruyama, Lang Sheng Yun, Ali Mahdavi-Amiri, Hao Richard Zhang
+**类别**: cs.CV
+**发布日期**: 2026-12-15
+**链接**: http://arxiv.org/abs/2612.25137v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy
+**作者**: Tianye Ding, Qixing Huang, Georgios Pavlakos
+**类别**: cs.CV
+**发布日期**: 2026-12-15
+**链接**: http://arxiv.org/abs/2612.25136v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### The Case for Machine Cognition
+**作者**: Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz, Xiangjue Dong, Karolina Drożdż, Anubhav Jangra, Jiseon Kim, Wei Li, Afra Mashhadi, Trung V. Phan, Kunal Samanta, Sunayana Samavedam, Tangming Yuan
+**类别**: cs.AI, cs.CL
+**发布日期**: 2026-12-15
+**链接**: http://arxiv.org/abs/2612.25135v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions
+**作者**: Benjamin Huth, Daniel Murnane
+**类别**: hep-ex, cs.LG, physics.ins-det
+**发布日期**: 2026-12-15
+**链接**: http://arxiv.org/abs/2612.25133v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### KAAN: Kolmogorov-Arnold attention network for medical image segmentation
+**作者**: Dalia Alzu'bi, A. Ben Hamza
+**类别**: cs.CV
+**发布日期**: 2026-12-15
+**链接**: http://arxiv.org/abs/2612.25130v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry
+**作者**: Haochen Luo Qi Liu
+**类别**: cs.SD, cs.AI, cs.CL
+**发布日期**: 2026-12-15
+**链接**: http://arxiv.org/abs/2612.25128v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation
+**作者**: Kevin Sheridan, Andrea Cohen, True Price, Akash Bapat, Luc Oth
+**类别**: cs.CV
+**发布日期**: 2026-12-15
+**链接**: http://arxiv.org/abs/2612.25124v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents
+**作者**: Weiye Hu, Baijun Chen, Zhangzheng Tu, Chen Jing, Zeming Yang, Zihuan Peng, Zanxin Chen, Yuhao Wang, Shengfang Zhai, Zihan Yang, Jiaheng Zhang, Mingyu Ding, Weinan Zhang, Xiaokang Yang, Yao Mu
+**类别**: cs.RO, cs.AI
+**发布日期**: 2026-12-15
+**链接**: http://arxiv.org/abs/2612.25122v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks
+**作者**: Borun Shi, Alfred Clemedtson
+**类别**: cs.LG
+**发布日期**: 2026-12-15
+**链接**: http://arxiv.org/abs/2612.25112v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
