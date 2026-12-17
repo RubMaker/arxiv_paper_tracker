@@ -148620,3 +148620,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-17)
+
+### Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis
+**作者**: Shilong Zhang, Shoufa Chen, Yatai Ji, Hui Ding, Wei Peng, Fanny Yang, Lu Guo, Mindi Yuan, Wei Liu, Ping Luo
+**类别**: cs.CV, cs.AI, cs.MM
+**发布日期**: 2026-12-16
+**链接**: http://arxiv.org/abs/2612.27231v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Cardea: Learning How Much Robot Policies Should Rely on Imagination
+**作者**: Xiuyu Yang, Haoyu Zhen, Yuncong Yang, Junyi Cao, Xueyang Yu, Chuang Gan
+**类别**: cs.RO, cs.CV
+**发布日期**: 2026-12-16
+**链接**: http://arxiv.org/abs/2612.27229v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning
+**作者**: Zhongxiao Cong, Alan Z. Song, Andrew Owens, Shubham Tulsiani
+**类别**: cs.CV
+**发布日期**: 2026-12-16
+**链接**: http://arxiv.org/abs/2612.27228v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Sampling a Language Model by Perturbing Its Weights
+**作者**: Akshat Gupta, Alexander Lu, Janice May Lin, Marquita Ellis, Leshem Choshen, Gopala Anumanchipalli, Chun-Liang Li
+**类别**: cs.AI, cs.CL
+**发布日期**: 2026-12-16
+**链接**: http://arxiv.org/abs/2612.27227v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### MOSAIC: Benchmarking Late-Bound Robotic Manipulation
+**作者**: Tingyi Yang, Yinghua Zhou, Hao Gu, Hao Dong, Maulik Bhatt, Thang Vu, Charles Ochoa, Rowan McAllister, Igor Vasiljevic, Vitor Guizilini, Junjie Ye, Yue Wang
+**类别**: cs.RO, cs.AI, cs.CV
+**发布日期**: 2026-12-16
+**链接**: http://arxiv.org/abs/2612.27226v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### NanoRelive: Interactive Video Replay in Real Time
+**作者**: Yue Chen, Xingyu Chen, Kaicheng Yu, Gerard Pons-Moll, Yuliang Xiu
+**类别**: cs.CV
+**发布日期**: 2026-12-16
+**链接**: http://arxiv.org/abs/2612.27224v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### DeFormer: Latent-Based Music Source Separation Beyond Four Stems
+**作者**: Or Tal, Yossi Adi
+**类别**: cs.SD, cs.LG
+**发布日期**: 2026-12-16
+**链接**: http://arxiv.org/abs/2612.27220v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation
+**作者**: Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour, Liyuan Zhu, Alex Trevithick, Rafał Karp, Enting Liu, Shalini De Mello, Ismini Lourentzou, Arash Vahdat
+**类别**: cs.CV, cs.LG
+**发布日期**: 2026-12-16
+**链接**: http://arxiv.org/abs/2612.27215v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development
+**作者**: Mantas Mazeika, Addison J. Wu, Richard Ren, Matei Anghel, Zhengyang Shan, Kaijian Zou, Jaehyuk J. Lim, Long Phan, Dan Hendrycks
+**类别**: cs.LG, cs.AI, cs.CL, cs.CY
+**发布日期**: 2026-12-16
+**链接**: http://arxiv.org/abs/2612.27214v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design
+**作者**: Ruirong Huang, Zhe Ou, Jienan Chen, Zihan Wang, Renjie Zhao
+**类别**: cs.AI, cs.AR, cs.SE
+**发布日期**: 2026-12-16
+**链接**: http://arxiv.org/abs/2612.27211v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness
+**作者**: Jiacheng Cui, Xinyue Bi, Jiacheng Liu, Xiaohan Zhao, Zhiqiang Shen
+**类别**: cs.CV
+**发布日期**: 2026-12-16
+**链接**: http://arxiv.org/abs/2612.27210v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### LidarCity: LiDAR Simulation in a Procedurally Generated World
+**作者**: Anastasiia Lelekova, Alexandra Ovsyannikova, Anastasiia Leskova, Daniil Baryshev, Maksim Petukhov, Boris Kovalenko, Vlas Zyrianov
+**类别**: cs.CV
+**发布日期**: 2026-12-16
+**链接**: http://arxiv.org/abs/2612.27206v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity
+**作者**: Tom Hickling, Justin Sirignano, Jonathan MacArt
+**类别**: physics.flu-dyn, cs.LG
+**发布日期**: 2026-12-16
+**链接**: http://arxiv.org/abs/2612.27198v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Perceptually Uniform Sliders for 3D Editing
+**作者**: David Serrano-Lozano, Duygu Ceylan, Yannick Hold-Geoffroy, Iliyan Georgiev, Javier Vazquez-Corral, Anna Frühstück
+**类别**: cs.GR, cs.CV
+**发布日期**: 2026-12-16
+**链接**: http://arxiv.org/abs/2612.27192v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Conformal Prediction Under Calibration Data Leakage in Language Models
+**作者**: Renjitha Kulavil, Hari Prasad
+**类别**: cs.CL, cs.AI, cs.LG
+**发布日期**: 2026-12-16
+**链接**: http://arxiv.org/abs/2612.27189v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
