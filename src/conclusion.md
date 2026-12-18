@@ -148774,3 +148774,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-18)
+
+### AMoMo: The Future as a Query for World Motion Models
+**作者**: Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu, Binbin Huang, Anpei Chen
+**类别**: cs.CV
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.29449v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### On Post-Hoc Dimensionality Reduction of Text Embeddings
+**作者**: Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber, Bill Psomas, Simon Clematide, Juri Opitz
+**类别**: cs.CL, cs.IR
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.29450v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking
+**作者**: Connor Dunlop, Pinar Yanardag
+**类别**: cs.CV
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.29448v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Self-Sparsifying Representations in Joint-Embedding Predictive Architectures
+**作者**: Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer, Salman Khan, Fahad Khan
+**类别**: cs.CV, cs.LG
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.29447v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
+**作者**: Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad Haris Khan, Salman Khan, Fahad Shahbaz Khan
+**类别**: cs.CV, cs.AI
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.29444v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation
+**作者**: Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar Hayat, Fatih Porikli, Pinar Yanardag
+**类别**: cs.CV
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.29445v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models
+**作者**: Ritesh Thawkar, Sara Ghaboura, Omkar Thawakar, Salman Khan, Fahad Shahbaz Khan, Jorma Laaksonen, Rao Muhammad Anwer
+**类别**: cs.CV
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.29446v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images
+**作者**: Jameel Hassan, Vishal M. Patel
+**类别**: cs.CV
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.29443v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language
+**作者**: Xin Zhou, Zongchuang Zhao, Zhibo Yang, Zhaohai Li, Dingkang Liang, Xiang Bai
+**类别**: cs.CV
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.29442v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning
+**作者**: Yiwei Lyu, Stefano Ambrogio, Ziyun Li, Anxhelo Diko, Honglak Lee, Todd C. Hollon, Chiao Liu, Barbara De Salvo, Jieyu Lin
+**类别**: cs.CV, cs.RO
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.29441v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Joint Discrete Diffusion
+**作者**: Andreas Bjerregaard, Ole Winther
+**类别**: cs.LG, cs.AI, cs.CL
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.29437v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes
+**作者**: Zehao Chen, Guojun Liu
+**类别**: cs.CV, cs.LG
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.29435v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Hybrid Analytic Differentiability for Physics Simulation
+**作者**: Eliot Xing, Eric Heiden, Miles Macklin
+**类别**: cs.RO, cs.LG
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.29429v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation
+**作者**: Qingle Liu, Chunyu Liu, Wenyi Li, Deyao Hong, Yong Yan, Kaicheng Yang, Kaituo Feng, Mingju Gao, Zheng Jiang, Yizhe Chi, Youjie Zheng, Zhikai Wang, Jinxi Li, Cheng Qian, Shulin Tian, Bingxiang He, Xiangyang Wang, Lang Feng, Siqi Zhong, Qiran Liu, Calvin Xiao, Kaisen Yang, Huan-ang Gao
+**类别**: cs.AI
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.29424v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding
+**作者**: Tommaso Galliena, Austin T. Wang, Angel X. Chang
+**类别**: cs.CV, cs.AI, cs.CL
+**发布日期**: 2026-12-17
+**链接**: http://arxiv.org/abs/2612.29421v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
