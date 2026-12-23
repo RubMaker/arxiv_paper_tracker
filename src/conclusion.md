@@ -149236,3 +149236,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-23)
+
+### EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations
+**作者**: Kyungwon Cho, Byungjun Kim, Shengze Wang, Taeksoo Kim, Hyunsoo Cha, Alex Trevithick, Shalini De Mello, Hanbyul Joo
+**类别**: cs.CV
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37754v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### ConvNets Beat Transformers in Parameter-Matched Looped Vision Models
+**作者**: Chaohao Yang, Jin Hong Moon, Anand Bhattad
+**类别**: cs.CV
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37755v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation
+**作者**: Minghui Guo, Linghao Liu, Meng Luo, Bobo Li, Hao Fei
+**类别**: cs.CV
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37753v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### CoWTracker2: Motion-Aware Sparse Point Tracking by Warping
+**作者**: Zihang Lai, Tom Monnier, Andrea Vedaldi
+**类别**: cs.CV
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37752v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE
+**作者**: Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong, Gang Yu, Difan Zou, Tao Chen
+**类别**: cs.LG, cs.CV
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37744v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Fast Quantum Algorithms for Collision Finding Require Exponential Memory
+**作者**: Matthew Ding, Fangqi Dong, Qipeng Liu, Kewen Wu, Tzu-Yi Yang, Mark Zhandry
+**类别**: quant-ph, cs.CC, cs.CR
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37740v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Ordered Action Transport for Generative Robot Policies
+**作者**: Guanting Ye, Wenhao Yu, Fangchuan Wang, Jiahao Li, Haohan Geng, Sai Li, Qiyan Zhao, Xiaofeng Zhang, Mingkai Li, Sin-Chi Kuok, Jianmin Ji, Ka-Veng Yuen
+**类别**: cs.RO
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37738v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### VOVR: Effective Vision-Only Video Restoration
+**作者**: Yujing Sun, Rongyuan Wu, Lingchen Sun, Shuaizheng Liu, Zhengqiang Zhang, Lei Zhang
+**类别**: cs.CV
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37737v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction
+**作者**: Robin Courant, Vicky Kalogeiton, Iasonas Kokkinos
+**类别**: cs.CV, cs.GR, cs.RO
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37736v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies
+**作者**: Adnan Faisal, Shiti Chowdhury, Ajwad Abrar
+**类别**: cs.CV, cs.AI, cs.CY
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37735v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation
+**作者**: Zhiyang Chen, Fan Long, Zhendong Su
+**类别**: cs.PL, cs.AI, cs.CR, cs.SE
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37731v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions
+**作者**: Mona Schirmer, Edward Eichhorn, Metod Jazbec, Eric Nalisnick, Michael Muthukrishna
+**类别**: cs.AI, cs.CL
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37726v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### CompSteer: Controllable Video Compositing via Spatiotemporal Interaction Maps
+**作者**: Peiqing Yang, Yijun Li, Qing Liu, Soo Ye Kim, Tianyu Wang, Yuqian Zhou, Shaoteng Liu, Zhe Lin, Shangchen Zhou, Chen Change Loy
+**类别**: cs.CV
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37723v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy
+**作者**: Alejandro O. Chara, Sara E. Purdue, Elizabeth R. Lucas, Robert J. Webster, Lara F. Harvey
+**类别**: cs.RO, physics.med-ph
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37721v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin
+**作者**: Mehrdad Mohammadi, Douglas G. Simpson
+**类别**: stat.ML, cs.LG, stat.AP, stat.ME, stat.OT
+**发布日期**: 2026-12-22
+**链接**: http://arxiv.org/abs/2612.37718v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
