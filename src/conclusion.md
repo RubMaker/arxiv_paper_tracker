@@ -149082,3 +149082,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-23)
+
+### Atlas: Persistent Spatial Memory for Map-Grounded World Generation
+**作者**: Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan, Philip Torr, Jeffrey Hawke, Fabio Pizzati, Jesse Allardice
+**类别**: cs.CV, cs.AI, cs.LG
+**发布日期**: 2026-12-21
+**链接**: http://arxiv.org/abs/2612.35528v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache
+**作者**: Bin Xiao, Yuanhao Guo, Li Yuan, Yonghong Tian, Weihao Yu
+**类别**: cs.CL, cs.AI, cs.LG
+**发布日期**: 2026-12-21
+**链接**: http://arxiv.org/abs/2612.35527v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models
+**作者**: Yufeng Yuan, Shuaiting Li, Jiahao Wang, Jingye Chen, Qiuyu Wang, Hao Ouyang, Yujun Shen, Haibin Shen, Yao Yao
+**类别**: cs.CV
+**发布日期**: 2026-12-21
+**链接**: http://arxiv.org/abs/2612.35525v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Omni-Agent: Harnessing Agents for Any Modality
+**作者**: Hao Fei, Mingyang Hao, Tianjie Ju, Bobo Li, Shengqiong Wu
+**类别**: cs.CV
+**发布日期**: 2026-12-21
+**链接**: http://arxiv.org/abs/2612.35524v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### States Before Pixels: Large-scale Text-to-Video Generation in Representation Space
+**作者**: Tianxing Wu, Yuanzheng Ci, Kaixin Ding, Xin Tao, Pengfei Wan, Ziwei Liu
+**类别**: cs.CV
+**发布日期**: 2026-12-21
+**链接**: http://arxiv.org/abs/2612.35523v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### OmegaLoop: Towards Scalable Deep Looping in Language Models
+**作者**: Jingbo Zhou, Huan Ma, Xinjiang Lu, Yihao Lv, Zhenghai Chen, Peixu Wang, Hua Wu, Haifeng Wang
+**类别**: cs.LG, cs.AI
+**发布日期**: 2026-12-21
+**链接**: http://arxiv.org/abs/2612.35519v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots
+**作者**: Runpei Dong, Xialin He, Saurabh Gupta, C. Karen Liu
+**类别**: cs.RO
+**发布日期**: 2026-12-21
+**链接**: http://arxiv.org/abs/2612.35514v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Driving-LRM: 4D Large Reconstruction Model for Driving Scenes
+**作者**: Junge Zhang, Yanqi Jia, Runze Liao, Xiangbo Gao, Zhengzhong Tu, Jiachen Li
+**类别**: cs.CV, cs.RO
+**发布日期**: 2026-12-21
+**链接**: http://arxiv.org/abs/2612.35513v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty
+**作者**: Anxing Xiao, David Hsu
+**类别**: cs.RO
+**发布日期**: 2026-12-21
+**链接**: http://arxiv.org/abs/2612.35510v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Signals and Limits of Black-Box Text Watermark Detection
+**作者**: Haonan Huang
+**类别**: cs.CL, cs.CR
+**发布日期**: 2026-12-21
+**链接**: http://arxiv.org/abs/2612.35509v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### What Matters in Query-Agnostic Visual Token Compression
+**作者**: George Pavlidis, Vasileios Arampatzakis, Vasileios Sevetlidis
+**类别**: cs.CV
+**发布日期**: 2026-12-21
+**链接**: http://arxiv.org/abs/2612.35508v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs
+**作者**: Homaira Huda Shomee, Dong Cao, Sourav Medya
+**类别**: cs.LG
+**发布日期**: 2026-12-21
+**链接**: http://arxiv.org/abs/2612.35501v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors
+**作者**: Heming Zhu, Jianchun Chen, Daoye Wang, Xu Chen, Alexandros Lattas, Paulo Gotardo, Thabo Beeler, Christian Theobalt, Marc Habermann
+**类别**: cs.CV
+**发布日期**: 2026-12-21
+**链接**: http://arxiv.org/abs/2612.35497v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training
+**作者**: Syed Mohammed Danish, Rishubh Parihar, R. Venkatesh Babu
+**类别**: cs.CV
+**发布日期**: 2026-12-21
+**链接**: http://arxiv.org/abs/2612.35491v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### LLM Agents Can Beat Commercial EDA Tool from Scratch
+**作者**: Ming Chen, Chengrui Gao, Rong-Xi Tan, Peng Xie, Ruo-Tong Chen, Xi Lin, Haoyuan Xu, Haopu Shang, Siyuan Xu, Mingxuan Yuan, Ke Xue, Chao Qian
+**类别**: cs.LG, cs.AI, cs.CE, cs.SE
+**发布日期**: 2026-12-21
+**链接**: http://arxiv.org/abs/2612.35488v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
