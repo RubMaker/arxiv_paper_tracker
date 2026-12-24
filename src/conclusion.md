@@ -149390,3 +149390,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-24)
+
+### Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work
+**作者**: Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang
+**类别**: cs.AI, cs.CL, cs.CY
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39769v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
+**作者**: Yen-Jen Wang, Shuying Deng, Haozhe Jiang, S. Shankar Sastry, Haozhi Qi, Pieter Abbeel
+**类别**: cs.RO, cs.AI, eess.SY
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39768v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### SolarWM-Lite: Less Is More for Interactive World Models
+**作者**: Junchao Huang, Shengju Qian, Zixin Zhang, Zhuoran Zhao, Guian Fang, Dongyue Lu, Xinye Li, Yue Su, Xianghao Kong, Yihua Du, Zhuotao Tian, Xinting Hu, Shaoshuai Shi, Xin WANG, Li Jiang
+**类别**: cs.CV
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39765v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?
+**作者**: Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, Dingjie Song, Junwen Miao, Tianlin Qu, Xinyang Bai, Yuxuan Wu, Jiarong Liang, Songcheng Cai, Qiulin Shang, Qiqi Lin, Rui-Jie Zhu, Cong Wei, Ruoxi Ning, Ziyang Wu, Yubo Wang, Cheng Luo, Haowen Xue, Yanfu Chen, Yulin Qiu, Liya Zhu, Zonglin Wu, Yipeng Zhu, Xinrui Qin, Xiangchao Chen, Zelin Zhao, Zining Huang, Yueyang Wang, Zehao Jin, Wenlong Deng, Jingyuan Zhang, Mingyang Gao, Jingzhe Ding, Xingwei Qu, Jiajun Shi, Keming Wu, Ziyan Jiang, Weicheng Gu, Xian Wu, Xueguang Ma, Wentao Ma, Yi Lu, Yuyu Zhang, Jimmy Lin, Haodong Duan, Rui Meng, Ge Zhang, Dongfu Jiang, Wenhu Chen, Ping Nie, Shen Yan, Kelsey R. Allen
+**类别**: cs.CL, cs.SE
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39766v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict
+**作者**: Jihyuk Byun, Jungmyung Wi, Geewook Kim
+**类别**: cs.AI
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39754v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis
+**作者**: Shang Li, Muheng Li, Mohan Jiang, Dequan Wang, Wenlong Mou
+**类别**: physics.chem-ph, cs.AI
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39749v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact
+**作者**: Kamrul Hasan
+**类别**: cs.CR, cs.LG
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39747v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses
+**作者**: Lennart Röstel, Johannes Pitz, Leon Sievers, Berthold Bäuml
+**类别**: cs.RO, cs.AI
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39744v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts
+**作者**: Hongbo Zhao, Fanhu Zeng, Mingkun Yang, Fei Zhu, Zhibo Yang, Shuai Bai, Gaofeng Meng, Zhaoxiang Zhang
+**类别**: cs.LG, cs.AI, cs.CL
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39741v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### ALBUM: Asset Localization By Unified Matching
+**作者**: Huachen Gao, Xin Zhang, Youjia Zhang, Sibo Wu, Wending Zhou, Binbin Liu, Anpei Chen
+**类别**: cs.CV
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39740v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### The Harness: One Agent Harness for Anything that Acts
+**作者**: Sihan Xu, Zilin Wang, Hui Shen, Zhengjie Xu, Weiyang Jin, Yuwei Niu, Ye Li, Jiechen Zhang, Yinpei Dai, Yunhao Luo, Wenhao Chai, Xuweiyi Chen, Ziwei Liu, Stella X. Yu
+**类别**: cs.AI, cs.CV
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39739v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation
+**作者**: Qinfeng Xiao, Chenhan Jiang, Wenyi Li, Xinyuan Zhang, Bo Yang, Kit-lun Yick, Yirui Guan, Lifu Wang, Xiaoxue Chen, Song Tang, Jiaxin Lin, Rui Chen
+**类别**: cs.CV
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39734v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Characterizing and Optimizing LLM Serving on Chiplet GPUs
+**作者**: Chihan Cui, Yang Zhou, Ming Liu
+**类别**: cs.DC, cs.AR, cs.LG, cs.OS
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39729v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### A harness for evaluating coding agents that build surrogate models
+**作者**: Maxwell Bolt, Maurice Reimer, Ilias Bilionis
+**类别**: cs.CE, cs.LG
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39727v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Axisymmetry-informed Neural Operators
+**作者**: Hao Tang, Jianwei Chen, Jiongyu Zhu, Hao Chen, Chao Li
+**类别**: cs.LG
+**发布日期**: 2026-12-23
+**链接**: http://arxiv.org/abs/2612.39725v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
