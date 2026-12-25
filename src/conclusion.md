@@ -149544,3 +149544,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-25)
+
+### Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions
+**作者**: Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna, Hao Fei
+**类别**: cs.CV
+**发布日期**: 2026-12-24
+**链接**: http://arxiv.org/abs/2612.41457v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction
+**作者**: Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo, Jian Luan, Dingkang Liang, Xiang Bai
+**类别**: cs.CV
+**发布日期**: 2026-12-24
+**链接**: http://arxiv.org/abs/2612.41456v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### WorldShop: Training-Free Scene Editing for Interactive World Models
+**作者**: Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag
+**类别**: cs.CV, cs.AI
+**发布日期**: 2026-12-24
+**链接**: http://arxiv.org/abs/2612.41455v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### WAM Beats VLA on Most Tasks in a Controlled Comparison
+**作者**: Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao Guo, Junyi Hu, Weijia Wu, Zhenxiong Tan, Weihao Yu
+**类别**: cs.RO, cs.AI, cs.CV
+**发布日期**: 2026-12-24
+**链接**: http://arxiv.org/abs/2612.41454v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### StreamFork: Ultra-Fast Parallel Streaming Video Reasoning
+**作者**: You Qin, Bobo Li, Roger Zimmermann, Hao Fei
+**类别**: cs.CV
+**发布日期**: 2026-12-24
+**链接**: http://arxiv.org/abs/2612.41453v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### RSIBench: Can AI Agents Improve Their Own Harnesses?
+**作者**: Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao Zhang, Yiwen Xie, Zhishang Xiang, Junwen Miao, Dingjie Song, Zining Huang, Liya Zhu, Jiarong Liang, Cong Wei, Rui-Jie Zhu, Ruoxi Ning, Haohang Huang, Xuan Lu, Wenlong Deng, Jingzhe Ding, Yifu Luo, Zehao Jin, Zelin Zhao, Hao Yu, Shukai Liu, Siwei Wu, Zhiheng Lyu, Jiajun Shi, Yu Wang, Yueyang Wang, Yuxuan Wu, Jingyuan Zhang, Han Zhou, Penghui Du, Xingwei Qu, Haodong Duan, Ziyang Wu, Cheng Luo, Jun Feng, Yuyu Zhang, Mohan Zhang, Xiaoyu Shen, Yaxin Du, Chengyi Yang, Zhiling Yan, Yuwen Li, Haotian Luo, Xian Wu, Jiajun Wu, Shaoyong Li, Yipeng Zhu, Zhengkang Guo, Tuney Zheng, Jian Yang, Yuhao Wu, Chenghua Lin, Ge Zhang, Dongfu Jiang, Ping Nie, Rui Meng, Wenhu Chen, Shen Yan, Kelsey R. Allen
+**类别**: cs.CL
+**发布日期**: 2026-12-24
+**链接**: http://arxiv.org/abs/2612.41450v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### RGBX-SR: RGB-Guided Intrinsic Super-Resolution
+**作者**: George Z. Wei, Michael Fischer, Krishna Kumar Singh, Jae Shin Yoon
+**类别**: cs.CV
+**发布日期**: 2026-12-24
+**链接**: http://arxiv.org/abs/2612.41449v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Motion World Models for Robot Control
+**作者**: Xiang Li, Yichi Zhang, Kanchana Ranasinghe, Ryan Burgert, Michael S. Ryoo
+**类别**: cs.RO
+**发布日期**: 2026-12-24
+**链接**: http://arxiv.org/abs/2612.41448v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Strongly Language-Centric Causal World Models
+**作者**: Shengqu Cai, Jiuhai Chen, Zhiyang Xu, Hansheng Chen, Boyang Deng, Ceyuan Yang, Zhengzhong Liu, Lvmin Zhang, Maneesh Agrawala, Leonidas Guibas, Gordon Wetzstein
+**类别**: cs.CV, cs.AI
+**发布日期**: 2026-12-24
+**链接**: http://arxiv.org/abs/2612.41447v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### PixRenderer: VAE-Free Streaming Generative Reference Rendering
+**作者**: Guian Fang, Dongyue Lu, Shengju Qian, Hanlin Chen, Dixuan Lin, Junchao Huang, Lutao Jiang, Yuchao Gu, Xin Wang, Mike Zheng Shou
+**类别**: cs.CV
+**发布日期**: 2026-12-24
+**链接**: http://arxiv.org/abs/2612.41443v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?
+**作者**: Wei Cao, Hao Zhang, Jiapeng Tang, Yuxuan Xue, Yulun Wu, Yingying Li, Ning Yu, Yaoyao Liu
+**类别**: cs.CV
+**发布日期**: 2026-12-24
+**链接**: http://arxiv.org/abs/2612.41441v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots
+**作者**: Jonguk Cheon, Jeonghwa Heo, Seokjin Park, Yeonsoo Park, Gyeongrak Choe, H. Jin Kim, Youngseok Jang
+**类别**: cs.RO, cs.CV
+**发布日期**: 2026-12-24
+**链接**: http://arxiv.org/abs/2612.41439v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
+**作者**: Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng, Changwei Peng, Hao Lin, Chunyang Zhu, Zhen Guo, Zhanpeng Huang, Ranwen Jia, Caizimu Shen, Jialin Zhang, Xu Fu, Lei Ke, Zhijun Chen, Yanghao Li, Wenhao Tang, Wenbo Li, Yinuo Chen, Qi Yao, Ke Yang, Weiyang Wang, Shengbang Liu, Yufan Chen, Haoyang Yu, Tianlin Li, Quanlu Zhang, Boxun Li, Feng Gao, Chao Yu, Yu Wang
+**类别**: cs.RO, cs.AI
+**发布日期**: 2026-12-24
+**链接**: http://arxiv.org/abs/2612.41437v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure
+**作者**: Guanlin Mo, Kangke Cheng, Hu Ding
+**类别**: cs.AI
+**发布日期**: 2026-12-24
+**链接**: http://arxiv.org/abs/2612.41435v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies
+**作者**: Sooyoung Kim, Nicolas Dickenmann, Sai Haneesh Allu, Daniel Wu, Jack Xu, Ankit Goyal
+**类别**: cs.RO
+**发布日期**: 2026-12-24
+**链接**: http://arxiv.org/abs/2612.41434v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
