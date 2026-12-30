@@ -149852,3 +149852,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-30)
+
+### Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation
+**作者**: Shangzhe Di, Zeren Jiang, Junyu Xie, Dima Damen, Andrew Zisserman, Chuhan Zhang, Tengda Han
+**类别**: cs.CV
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45392v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Reelvolve: Recursively Self-Evolving Code-Video Agents
+**作者**: Merrick Lei, Yujia Zhang, Longbin Ji, Kaifei Wang, Xiaodi Li, Le Wang, Quande Liu, Xi Chen
+**类别**: cs.AI
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45391v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation
+**作者**: Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang, Hung-Kai Chung, Sheng-Yu Huang, Chi-Pin Huang, Yu-Chiang Frank Wang
+**类别**: cs.RO, cs.CV, cs.LG
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45387v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Beyond Invariance: Learning Typed Multiview Representations
+**作者**: Ashley Leung, Jerred Chen, Jacob Lin, Simon Weber, Ronald Clark
+**类别**: cs.CV
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45388v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images
+**作者**: Chengqi Duan, Kaiyue Sun, Rongyao Fang, Ke Wang, Zhekai Chen, Ruichuan An, Yueman Feng, Hongsheng Li, Yi Ma, Manyuan Zhang, Xihui Liu
+**类别**: cs.CV
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45386v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### LexA: Scaling Language Model Adaptation Beyond GPU Memory
+**作者**: Woomin Song, JB Kim, Daewon Choi, Saket Dingliwal, Jinwoo Shin, Aram Galstyan
+**类别**: cs.CL, cs.AI
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45385v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### A Theory of Collective Communications
+**作者**: Ryan Yang
+**类别**: cs.NI, cs.DC
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45381v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models
+**作者**: Kinga Tshering, Sumon Das, Shahriyar Zaman Ridoy, Md. Samiul Alim, Azmine Toushik Wasi, Dong-Kyu Chae, Mohammad Ali Moni
+**类别**: cs.CL
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45380v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents
+**作者**: Chongyu Fan, Gaowen Liu, Ramana Rao Kompella, Sijia Liu
+**类别**: cs.RO
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45377v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded
+**作者**: Ely Sheikh
+**类别**: cs.LG
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45376v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Trading Off Autonomy and Learning with Adaptive LLM Cascades
+**作者**: Yilun Hua, Yoav Artzi
+**类别**: cs.LG, cs.AI
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45373v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Inferring Purpose from Visual Gaze
+**作者**: John K. Tsotsos, Markus D. Solbach, Tiffany Wu, Paria Mehrani, Mohit Goyal, Sakar Khattar, Konstantine Tsotsos
+**类别**: cs.CV, cs.RO, q-bio.NC
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45369v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking
+**作者**: Abishek Thirunavukkarasu, Quinn Burke, Aruna Jayasena
+**类别**: cs.CR, cs.AR
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45368v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space
+**作者**: Winfried Ripken, Michael Plainer, Gregor Lied, J. Thorben Frank, Max Eissler, Oliver T. Unke, Frank Noé, Klaus-Robert Müller, Stefan Chmiela
+**类别**: physics.chem-ph, cs.LG, physics.comp-ph, q-bio.BM
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45361v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### A predictive framework for non-stationary change-point detection
+**作者**: Alex Huang, Jonghyeok Lee, Yao Xie
+**类别**: cs.LG, math.ST, stat.ME
+**发布日期**: 2026-12-28
+**链接**: http://arxiv.org/abs/2612.45359v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
