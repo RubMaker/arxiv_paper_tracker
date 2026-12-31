@@ -150006,3 +150006,157 @@ VGGT-Edit的提出为3D场景编辑领域提供了一种新的解决方案，其
 
 ---
 
+
+
+## ArXiv论文 - 最近5天 (截至 2026-12-31)
+
+### PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models
+**作者**: Yawen Luo, Nanxuan Zhao, Ziwen Chen, Difan Liu, Haitian Zheng, Krishna Kumar Singh, Yiran Xu, Tianfan Xue
+**类别**: cs.CV
+**发布日期**: 2026-12-29
+**链接**: http://arxiv.org/abs/2612.47191v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Imagine a World with an Evolving Panoramic Memory
+**作者**: Sibo Wu, Binbin Huang, Shenhan Qian, Huachen Gao, Anpei Chen
+**类别**: cs.CV
+**发布日期**: 2026-12-29
+**链接**: http://arxiv.org/abs/2612.47188v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Bridging Perceptual and Analytic Dynamics via Function Alignment
+**作者**: Yuxuan Wu, Gus Xia
+**类别**: cs.LG, cs.AI
+**发布日期**: 2026-12-29
+**链接**: http://arxiv.org/abs/2612.47187v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### WorldBind: Surfel-Anchored Memory for Persistent World Generation
+**作者**: Zijie Wu, Wenbo Hu, Wangbo Yu, Kunhao Liu, Menghan Xia, Ying Shan, Xiang Bai
+**类别**: cs.CV
+**发布日期**: 2026-12-29
+**链接**: http://arxiv.org/abs/2612.47186v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Toner: Improving Muon and AdamW with Input Geometry
+**作者**: Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang, Zhiyuan Li
+**类别**: cs.LG
+**发布日期**: 2026-12-29
+**链接**: http://arxiv.org/abs/2612.47176v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories
+**作者**: Tim Sziburis, Susanne Blex, Tobias Glasmachers, Ioannis Iossifidis
+**类别**: q-bio.NC, cs.RO, eess.SY
+**发布日期**: 2026-12-29
+**链接**: http://arxiv.org/abs/2612.47174v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching
+**作者**: Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong
+**类别**: cs.LG, math.DS
+**发布日期**: 2026-12-29
+**链接**: http://arxiv.org/abs/2612.47173v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Selection Regret: Validating Automatic Evaluators for Robot Policies
+**作者**: Dongda Li, Senem Velipasalar
+**类别**: cs.RO, cs.AI, cs.LG
+**发布日期**: 2026-12-29
+**链接**: http://arxiv.org/abs/2612.47170v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods
+**作者**: Egor Surkov, Andrey Savochkin, Grigorii Gulii, Konstantin Sozykin, Dmitry Osin, Albert Bogdanov, Aleksei Shestov, Artem Sakhno, Maksim Makarenko, Andrey Savchenko, Evgeny Burnaev, Egor Shvetsov
+**类别**: cs.LG
+**发布日期**: 2026-12-29
+**链接**: http://arxiv.org/abs/2612.47169v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Poisson Limits of Bernoulli Bandits
+**作者**: Wenjia Ba, Lin Fan, Peter W. Glynn, J. Michael Harrison
+**类别**: stat.ML, cs.LG
+**发布日期**: 2026-12-29
+**链接**: http://arxiv.org/abs/2612.47167v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
+**作者**: Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woojin Cheong, MinSeo Kim, Tongmin Kim, Jin Hyeon Kim, Junsu Kim, Kyochul Jang, Junhyeok Choi, Hyunkoo Lee, Seungryong Kim, Youngjae Yu, Sunghwan Hong, Yunsung Lee
+**类别**: cs.RO, cs.AI
+**发布日期**: 2026-12-29
+**链接**: http://arxiv.org/abs/2612.47164v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med
+**作者**: Deepti Gupta, Lulu Xie, Akshay Mhatre, Noujoud Nader, Lavanya Elluria, Jia Zou
+**类别**: cs.LG, cs.AI
+**发布日期**: 2026-12-29
+**链接**: http://arxiv.org/abs/2612.47157v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Trojan Workers in Decentralized LLM Inference
+**作者**: Niccolò Ronchetti
+**类别**: cs.LG, cs.AI, cs.CR
+**发布日期**: 2026-12-29
+**链接**: http://arxiv.org/abs/2612.47153v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration
+**作者**: Niloofar Mohamadi, Reshma Prasad, Alessandro Vacca, Stefano Maxenti, Salvatore D'Oro, Leonardo Bonati, Antonio Capone, Michele Polese, Tommaso Melodia
+**类别**: cs.DC, cs.NI
+**发布日期**: 2026-12-29
+**链接**: http://arxiv.org/abs/2612.47152v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
+### Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities
+**作者**: Yi Han, Hai-Xiao Wang
+**类别**: stat.ML, cs.LG, math.PR, math.ST
+**发布日期**: 2026-12-29
+**链接**: http://arxiv.org/abs/2612.47148v1
+
+**论文分析出错**: Your account org-3a9eef7ef265480d83cf544027ea2da2 <ak-f56ipa7zu1g111exsf41> is suspended due to insufficient balance, please recharge your account or check your plan and billing details
+
+---
+
